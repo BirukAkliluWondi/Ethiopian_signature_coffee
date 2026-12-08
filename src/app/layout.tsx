@@ -21,11 +21,15 @@ export const metadata: Metadata = {
     process.env.NEXT_PUBLIC_SITE_URL || "https://ethiopiansignature.com"
   ),
   title: {
-    default: "ETHIOPIAN SIGNATURE COFFEE | Beyond Coffee, Building Coffee Businesses",
-    template: "%s | Ethiopian Signature Coffee",
+    default: "Site Unavailable",
+    template: "%s",
   },
-  description:
-    "Discover the Excellence of Ethiopian Coffee. Turnkey specialty café setup, barista certification, hospitality business consultancy, luxury event catering, and direct-trade highland origins in Addis Ababa.",
+  description: "This site is currently unavailable.",
+  robots: {
+    index: false,
+    follow: false,
+  },
+  /* Temporarily commented out pending client payment:
   keywords: [
     "Ethiopian Signature Coffee",
     "Addis Ababa coffee consultancy",
@@ -62,6 +66,7 @@ export const metadata: Metadata = {
       "Turnkey café execution, barista certification, commercial consultancy, and direct-trade Ethiopian coffee.",
     images: ["/logo.png"],
   },
+  */
 };
 
 export const viewport: Viewport = {
@@ -98,11 +103,13 @@ export default function RootLayout({
   return (
     <html lang="en" className={`scroll-smooth ${ebGaramond.variable} ${plusJakartaSans.variable}`}>
       <body className="bg-white text-text-main font-sans antialiased flex flex-col min-h-screen selection:bg-brand-green selection:text-white">
+        {/* Temporarily commented out pending client payment:
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(ORGANIZATION_JSON_LD) }}
         />
         {children}
+        */}
       </body>
     </html>
   );
