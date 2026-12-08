@@ -76,6 +76,7 @@ export const viewport: Viewport = {
   viewportFit: "cover",
 };
 
+/* Temporarily commented out pending client payment:
 const ORGANIZATION_JSON_LD = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
@@ -94,12 +95,13 @@ const ORGANIZATION_JSON_LD = {
   },
   openingHours: "Mo-Sa 08:30-18:30",
 };
+*/
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout(
+  _props: Readonly<{
+    children: React.ReactNode;
+  }>
+) {
   return (
     <html lang="en" className={`scroll-smooth ${ebGaramond.variable} ${plusJakartaSans.variable}`}>
       <body className="bg-white text-text-main font-sans antialiased flex flex-col min-h-screen selection:bg-brand-green selection:text-white">
